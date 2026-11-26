@@ -11,6 +11,24 @@
 <link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAEoElEQVR42u3dP28jRRiA8fnn9ck+5zASQSKgFJCIK6GiQSko06ZEosjHiESXdHyElBS4os01KJ+ABilFFAkXm4vE6VxYhNiemZdiLxaczkYi9s7YeX66IndnaVfjJ7NeJ55RCgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAdadzOyFjjDEm4QmISAjhnf9lrdU65YjFGGOMVAtmoOXMPTHGw8PDvb29yWRS/zwkItbasiyPjo5ERGstIkqp6gut9fHx8dbWVgih/nkoxthoNM7Pz09PT6uBot23OeeUUr1eT5Iqy7LqY1rJ9K9lWaY9t16vNx2oXJ613DIaDofee+99/cMUYzTGDAaDWQ8YDAabm5vVw2o+t2pAhsNhdt/2Gb6IrtJJFZC1dtYDrLXOuSQBVQOS9vbi3c8Xl04QEAgIBAQCAggIBAQCAgEBBAQCAgGBgAACAgGBgEBAAAGBgEBAICAQEEBAICAQEAgIICAQEAgIBAQQEAgIBAQCAggIBAQCwqrLbpVWEYn3aj50dcQ5x011YtNDVwufE9A8zWbTGFMURYLZ2BilVKvVmvWAVquVaiuPakCazSYBzZt7lFL9fv/y8nI8Hs9Zr3l5J2Ctvbq6mvWAi4uL8XicZKuDEEJRFP1+fzpQmchutx6t9XSTiiRHrzYVWLlzA1aSzvGcku7JNf9bPOdzAwAuYVzCsh0vLmBgBnrMt/GpnyrJbxLKKCBrbQjh5OTk4OAg7RuJ+/v7/9ozVSlRSiv185ff7LY37pK8kSjytFH8dH31/eWvVuuQze2Yy2ruUUptb2/v7OwkPI05P0XZbT/7fKMbvTe1BzQRaTSbnwxucrtqZPezsNFoFGNMuGfq7e3trAf8FX30/s+QICAv0vF2nN9mzdkFpLU29+o/+vzjGqWNfvOn7hNTyqS9O12VgFZLFIlLe11rtdHZjwABPeBFt5K2c8osawy9n4wlagJa17mnad2LP65/eX1TGBMXeluktQoi33706U57YxSC0ZqA1i4gJc42Xry6/uH335Z0iK/e++B5p3sXAjPQ2l7E2s45bZw2XhZ5f2S0jiKFXoHfWCegh17IqnQWHJDScUV+dYNPZYCAQEAgIBAQQEAgIBAQCAggIBAQCAgEBBAQCAgEBAICCAgEBAICAYGAAAICAYGA8IjwydQH0Uq9WTFooeuGVaspaAJae2OJUWQsC17/oFrrw6/Ch5sJ6H+y2oz85Lutz77ufui0kQUvM6Wjki86749SLKdHQDVdvILE3fbG8053WdNb8F6EBabWuaFRDHFp6/fkuSgiAS22IW31ox6B7AKq1vj13ic5tDEmzJ5RgogX8SL1v/nhRbzEyJ6p/6nT6Tjn6l8keqrbnfmaptsoXNF8Fqyq/9oiooonT12DgOZNAEqps7Ozu7u7yWRS/zrR1VYHZVm+/e/3X/x4ffXx65txjPX3E0U9ce781UulVHaLjQMPuZPIS6o16v85D816GWTT3RZVu73E+/cYAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAff4Gcj/JBfUxbgUAAAAASUVORK5CYII=">
 <meta name="apple-mobile-web-app-title" content="Cuadre">
 <style>
+/* Letras incluidas en la app (sin internet): solo se cargan las que se usan */
+@font-face{font-family:'Albert Sans';font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/albert-sans-latin-wght-normal.woff2) format('woff2')}
+@font-face{font-family:'Albert Sans';font-style:italic;font-weight:100 900;font-display:swap;src:url(fonts/albert-sans-latin-wght-italic.woff2) format('woff2')}
+@font-face{font-family:'Figtree';font-style:normal;font-weight:300 900;font-display:swap;src:url(fonts/figtree-latin-wght-normal.woff2) format('woff2')}
+@font-face{font-family:'Figtree';font-style:italic;font-weight:300 900;font-display:swap;src:url(fonts/figtree-latin-wght-italic.woff2) format('woff2')}
+@font-face{font-family:'Cabin';font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/cabin-latin-wght-normal.woff2) format('woff2')}
+@font-face{font-family:'Cabin';font-style:italic;font-weight:400 700;font-display:swap;src:url(fonts/cabin-latin-wght-italic.woff2) format('woff2')}
+@font-face{font-family:'Inconsolata';font-style:normal;font-weight:200 900;font-display:swap;src:url(fonts/inconsolata-latin-wght-normal.woff2) format('woff2')}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/montserrat-latin-wght-normal.woff2) format('woff2')}
+@font-face{font-family:'Montserrat';font-style:italic;font-weight:100 900;font-display:swap;src:url(fonts/montserrat-latin-wght-italic.woff2) format('woff2')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:300 700;font-display:swap;src:url(fonts/space-grotesk-latin-wght-normal.woff2) format('woff2')}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:200 700;font-display:swap;src:url(fonts/oswald-latin-wght-normal.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/poppins-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/poppins-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/poppins-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/poppins-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:800;font-display:swap;src:url(fonts/poppins-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:900;font-display:swap;src:url(fonts/poppins-latin-900-normal.woff2) format('woff2')}
 :root{
   /* Valores iniciales; el JS los reemplaza con los de Personalizar */
   --bg:#07070D; --bgfill:#07070D; --fg:#fff; --s1:rgba(255,255,255,.06); --s2:rgba(255,255,255,.11); --s3:rgba(255,255,255,.18);
@@ -259,6 +277,7 @@ html[data-cua="fade"] .te.new{animation:fadeIn calc(.4s*var(--tm)) ease-out both
 .hbtn:active{transform:scale(.94)}
 .hbadge{min-width:18px;height:18px;padding:0 5px;background:var(--fg);color:var(--bg);font-size:11px;font-weight:800;display:grid;place-items:center;border-radius:var(--r)}
 .hbadge.bump{animation:pop calc(.4s*var(--tm)) var(--spring)}
+.hist .row{content-visibility:auto;contain-intrinsic-size:auto calc(54px*var(--dens))}
 .histwrap{height:0;overflow:hidden;transition:height calc(.42s*var(--tm)) var(--ease)}
 .hist{height:100%;display:flex;flex-direction:column;gap:calc(6px*var(--dens));overflow-y:auto;scrollbar-width:none;padding-bottom:8px}
 .hist::-webkit-scrollbar{display:none}
@@ -713,14 +732,10 @@ const TEX = {
 const FONTS = ['Albert Sans','Figtree','Cabin','Inconsolata','Poppins','Montserrat','Space Grotesk','Oswald','Sistema'];
 const FONT_SPEC = { 'Figtree':'400..900','Albert Sans':'400..900','Cabin':'400..700','Inconsolata':'400..900','Montserrat':'400..900','Space Grotesk':'400..700','Oswald':'400..700','Poppins':'400;500;600;700;800;900' };
 const fontsLoaded = {};
-function loadFont(f){
+function loadFont(f){             // las letras van dentro de la app (carpeta fonts): se cargan solas al usarlas, sin internet
   if(f === 'Sistema' || fontsLoaded[f] || !FONT_SPEC[f]) return;
   fontsLoaded[f] = true;
-  try{
-    const l = document.createElement('link'); l.rel = 'stylesheet';
-    l.href = 'https://fonts.googleapis.com/css2?family=' + f.replace(/ /g, '+') + ':wght@' + FONT_SPEC[f] + '&display=swap';
-    document.head.appendChild(l);
-  }catch(e){}
+  try{ document.fonts && document.fonts.load('700 20px \'' + f + '\''); }catch(e){}
 }
 
 // Temas viejos traían "pop" (sí/no); ahora es numAnim.
@@ -824,7 +839,10 @@ function loadState(){
   }
   if(cfg.startCap !== 'last'){ S.cap = cfg.startCap; if(!presetOf(S.cap)) S.customCap = S.cap; }    // capacidad por default: se queda fija al abrir la app
 }
-function saveState(){
+let saveT = 0;
+function saveState(){ clearTimeout(saveT); saveT = setTimeout(saveNow, 250); }   // se agrupa: no escribe en el teléfono en cada tecla
+function saveNow(){
+  clearTimeout(saveT); saveT = 0;
   try{ localStorage.setItem(STATE_KEY, JSON.stringify({ cap:S.cap, customCap:S.customCap, mode:S.mode, hist:S.hist, hs:S.hs, buf:{ ...S.buf }, calc:S.calc, expr:S.expr, tape:S.tape, pend:S.pend })); }catch(e){}
 }
 
@@ -1005,7 +1023,9 @@ function varsFor(){
     v['--fill-' + k] = a < 0 ? null : (a === 0 ? 'transparent' : 'color-mix(in srgb, ' + cfg['f_' + k + '_c'] + ' ' + Math.min(100, a) + '%, transparent)'); });
   return v;
 }
+let cfgVer = 0;
 function applyCfg(){
+  cfgVer++;
   const v = varsFor(), root = document.documentElement;
   [root, $('demo')].forEach(el => { if(el) for(const k in v){ if(v[k] === null) el.style.removeProperty(k); else el.style.setProperty(k, v[k]); } });
   const dh = $('demoHalo');
@@ -1018,7 +1038,8 @@ function applyCfg(){
   cl.toggle('nodate', !cfg.showDate); cl.toggle('nochip', !cfg.showChip); cl.toggle('nokicker', !cfg.showKicker); cl.toggle('showkeys', cfg.showKeys); cl.toggle('noinicon', !cfg.showInIcon);
   root.dataset.na = cfg.numAnim; root.dataset.row = cfg.rowAnim; root.dataset.pos = cfg.stagePos; root.dataset.hs = cfg.histStyle; root.dataset.ka = cfg.kbAnim; root.dataset.kp = cfg.kbPress; root.dataset.cua = cfg.calcUp; root.dataset.cka = cfg.calcKeys;
   $('kb').classList.toggle('copcolor', cfg.calcOpColor);
-  if(!cfg.showInIcon && S.calc && booted) setCalc(false, true);   // sin botón no se puede salir: vuelve a lo normal if(typeof renderTape === 'function' && booted) renderTape();
+  if(!cfg.showInIcon && S.calc && booted) setCalc(false, true);   // sin botón no se puede salir: vuelve a lo normal
+  if(typeof renderTape === 'function' && booted) renderTape();
   const m = document.querySelector('meta[name=theme-color]'); if(m) m.content = cfg.bg;
   loadFont(cfg.font); loadFont(cfg.numFont);
   lastCapApplied = S.cap;
@@ -1246,7 +1267,8 @@ function fxLoop(ts){
   const raw = Math.min(.05, Math.max(0, (ts - fxLast) / 1000) || 0); fxLast = ts;
   const dt = raw * (cfg.auroraSp / 4) * (cfg.speed / 100);
   let any = false;
-  [fxMain, fxDemo].forEach(f => { if(f && f.active && f.cvs.isConnected){ any = true; fxDraw(f, dt); } });
+  const custOpen = $('cust').classList.contains('open');
+  [fxMain, fxDemo].forEach(f => { if(f && f.active && f.cvs.isConnected && (f === fxMain || custOpen)){ any = true; fxDraw(f, dt); } });   // la vista previa no se dibuja con Personalizar cerrado
   if(any && cfg.speed > 0 && !document.hidden && !reduceMotion) fxRaf = requestAnimationFrame(fxLoop);
 }
 function fxKick(){ if(!fxRaf){ fxLast = performance.now(); fxRaf = requestAnimationFrame(fxLoop); } }
@@ -1437,8 +1459,8 @@ function setHTML(el, h){ if(el._h === h) return false; el.innerHTML = h; el._h =
 // halo: destello al cambiar / al guardar
 function kick(strong){
   if(!cfg.glowReact || cfg.speed === 0) return;
-  const k = $('halokick'); k.classList.remove('go', 'strong'); void k.offsetWidth;
-  if(strong) k.classList.add('strong'); k.classList.add('go');
+  const k = $('halokick'); k.classList.remove('go', 'strong');
+  cancelAnimationFrame(k._r); k._r = requestAnimationFrame(() => { if(strong) k.classList.add('strong'); k.classList.add('go'); });
 }
 // números que "cuentan" hasta el nuevo valor
 const shown = [], raf = [];
@@ -1473,6 +1495,7 @@ function renderStage(){
 /* ---- hoja del historial ---- */
 const rowPx = () => (54 + 6) * cfg.density / 100;
 function targetH(st){
+  if(st === 'closed') return 0;
   const compact = document.documentElement.classList.contains('compact');
   const content = $('hist').scrollHeight || 44;
   const peek = Math.min(content, Math.round(rowPx() * cfg.peekRows * (compact ? .6 : 1)));
@@ -1489,8 +1512,12 @@ function applyHist(animate){
 function setHS(st){
   S.hs = st; renderHist(); saveState();
 }
+let histSig = '';
 function renderHist(){
   const list = $('hist'), n = S.hist.length;
+  const sig = S.hs + '|' + lastAdded + '|' + cfgVer + '|' + JSON.stringify(S.hist);
+  if(sig === histSig) return;            // nada cambió: no se rehace la lista (antes se rehacía en cada tecla)
+  histSig = sig;
   list.innerHTML = n
     ? S.hist.map((it, i) => rowHTML(it, { i, x:true, isNew:lastAdded && i === 0 })).join('')
     : '<div class="hempty">Aún no guardas nada. Toca + para guardar un resultado.</div>';
@@ -1594,7 +1621,7 @@ function commit(){               // guarda en el historial; el resultado se qued
   S.hist.unshift({ ...d, t:Date.now() }); S.hist = S.hist.slice(0, cfg.histMax); lastAdded = true;
   vib(); snd('save'); kick(true); pulseBig();
   const a = $('add'); a.classList.remove('pulse'); void a.offsetWidth; a.classList.add('pulse');
-  render(); focusMain(true);
+  render(); saveNow(); focusMain(true);          // lo guardado en el historial se escribe al instante
 }
 function reuse(i){               // tocar una línea del historial la vuelve a poner en la calculadora
   const it = S.hist[i]; if(!it) return;
@@ -1606,16 +1633,16 @@ function reuse(i){               // tocar una línea del historial la vuelve a p
 function removeHist(i){
   undoSnap = { hist:S.hist.slice() };
   S.hist.splice(i, 1);
-  toast('Quitado del historial', 'Deshacer', undo); snd('del'); render();
+  toast('Quitado del historial', 'Deshacer', undo); snd('del'); render(); saveNow();
 }
 function clearHist(){
   if(!S.hist.length) return;
   undoSnap = { hist:S.hist.slice() }; S.hist = [];
-  toast('Historial limpio', 'Deshacer', undo); snd('del'); render();
+  toast('Historial limpio', 'Deshacer', undo); snd('del'); render(); saveNow();
 }
 function undo(){
   if(!undoSnap) return;
-  S.hist = undoSnap.hist; undoSnap = null; hideToast(); render();
+  S.hist = undoSnap.hist; undoSnap = null; hideToast(); render(); saveNow();
 }
 function toggleMode(){
   if(S.calc) setCalc(false, true);
@@ -1694,7 +1721,7 @@ function calcSave(){               // ✓: anota el resultado una sola vez; sube
   S.pend = { e, r:v, t:Date.now() }; S.calcEq = true;      // solo en las operaciones de la calculadora (el Historial de siempre es aparte)
   S.expr = String(v);                                        // el resultado pasa al campo para seguir calculando con él
   vib(); snd('save'); kick(true); pulseBig();
-  syncInputs(); render();
+  syncInputs(); render(); saveNow();
 }
 const teHTML = (x, cls, st) => '<div class="te' + (cls || '') + '"' + (st || '') + '>' + (x.e ? '<span>' + esc(exprShow(x.e)) + ' =</span>' : '') + '<b>' + fmtNum(x.r) + '</b></div>';
 function openCov(){
@@ -1953,7 +1980,7 @@ const TAB_DEFS = {
     H('Dentro de la tarjeta'), TG('showKicker', 'Mostrar el texto de arriba («TOTAL»)', 'stage'), W(() => cfg.showKicker, TX('kickerText', 'Texto de arriba', 'stage'))
   ],
   texto:[
-    H('Letras'), { type:'help', text:'Las letras se descargan la primera vez que las eliges (necesita internet). Sin conexión se ve la letra del sistema.' }, SL('font', 'Letra de la app', FONTS.map(f => [f, f]), 'hdr'), SL('numFont', 'Letra de los números', FONTS.map(f => [f, f]), 'stage'),
+    H('Letras'), SL('font', 'Letra de la app', FONTS.map(f => [f, f]), 'hdr'), SL('numFont', 'Letra de los números', FONTS.map(f => [f, f]), 'stage'),
     TG('numItalic', 'Números en cursiva', 'stage'), SG('numWeight', 'Grosor de los números', [[600,'Medio'],[700,'Negrita'],[800,'Extra'],[900,'Black']], 'stage'),
     H('Tamaños'), R('numScale', 'Tamaño de los números', 40, 160, 5, 'stage', v => v + '%'),
     R('uiScale', 'Tamaño del texto general', 85, 125, 5, 'all', v => v + '%'), R('track', 'Espacio entre números', -8, 4, 1, 'stage', v => v)
@@ -2377,7 +2404,8 @@ function fit(){
 if(window.visualViewport){ window.visualViewport.addEventListener('resize', fit); window.visualViewport.addEventListener('scroll', () => window.scrollTo(0, 0)); }
 window.addEventListener('resize', fit);
 if(window.ResizeObserver) new ResizeObserver(schedHalo).observe($('stage'));
-document.addEventListener('visibilitychange', () => { if(!document.hidden) $('dateLine').textContent = dateLine(); });
+document.addEventListener('visibilitychange', () => { if(document.hidden) saveNow(); else $('dateLine').textContent = dateLine(); });
+window.addEventListener('pagehide', saveNow);
 
 /* ============================================================
    INICIO

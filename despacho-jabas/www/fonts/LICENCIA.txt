@@ -1,0 +1,5 @@
+Letras incluidas en Cuadre para que funcionen sin internet.
+Todas son de Google Fonts, publicadas con la licencia SIL Open Font License 1.1 (OFL),
+que permite incluirlas en apps: https://openfontlicense.org
+Archivos tomados de los paquetes @fontsource (solo caracteres latinos, que cubren el español).
+Albert Sans, Figtree, Cabin, Inconsolata, Poppins, Montserrat, Space Grotesk, Oswald.
